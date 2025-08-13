@@ -1,0 +1,41 @@
+{
+  "info": {
+    "name": "Video Recommendation API",
+    "_postman_id": "e55f7b9f-7b7a-4b70-94bb-000000000001",
+    "description": "Local endpoints for the Video Recommendation Engine.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/",
+          "protocol": "http",
+          "host": ["127","0","0","1"],
+          "port": "8000",
+          "path": [""]
+        }
+      }
+    },
+    {
+      "name": "Get Recommendations by User ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/recommend/1?top_k=5",
+          "protocol": "http",
+          "host": ["127","0","0","1"],
+          "port": "8000",
+          "path": ["recommend","1"],
+          "query": [
+            { "key": "top_k", "value": "5" }
+          ]
+        }
+      }
+    }
+  ]
+}
