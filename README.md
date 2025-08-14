@@ -58,20 +58,6 @@ DATABASE_URL=sqlite:///./app.db
 alembic upgrade head
 ```
 
-### 6. Collect Initial Data
-```cmd
-# Collect posts
-python -m app.collect_data
-
-# Collect users  
-python -m app.collect_users
-
-# Collect basic interactions
-python -m app.collect_interactions
-
-# Collect enhanced interactions (view, like, inspire, rating)
-python -m app.collect_interactions_enhanced
-```
 
 ### 7. Start the Server
 ```cmd
