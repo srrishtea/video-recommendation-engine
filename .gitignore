@@ -1,10 +1,24 @@
+# Python virtual environment
 venv/
+.venv/
+
+# Python cache files
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+
+# SQLite / database files
 *.sqlite
 *.db
+
+# Environment variables
 .env
+
+# Alembic migration cache/temp
 .alembic/
 .alembic_tmp/
+
+# OS specific (optional but useful)
+.DS_Store
+Thumbs.db
